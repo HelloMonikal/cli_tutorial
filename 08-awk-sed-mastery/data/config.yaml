@@ -1,0 +1,20 @@
+# 服务器配置
+server:
+  host: 0.0.0.0
+  port: 8080
+  debug: true
+  
+database:
+  host: db.internal
+  port: 5432
+  name: prod_db
+  pool_size: 25
+  
+cache:
+  host: redis.internal
+  port: 6379
+  
+logging:
+  level: debug
+  format: json
+  output: /var/log/app/

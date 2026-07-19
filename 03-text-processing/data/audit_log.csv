@@ -1,0 +1,26 @@
+timestamp,user,action,resource,status,latency_ms
+2026-07-13 08:01:23,alice,login,,success,12
+2026-07-13 08:01:45,alice,read,doc_42.pdf,success,8
+2026-07-13 08:02:01,bob,login,,success,15
+2026-07-13 08:02:30,bob,write,doc_17.pdf,success,45
+2026-07-13 08:03:00,alice,read,doc_88.pdf,failure,502
+2026-07-13 08:03:12,charlie,login,,failure,1003
+2026-07-13 08:03:45,charlie,login,,success,18
+2026-07-13 08:04:10,charlie,delete,doc_99.pdf,success,22
+2026-07-13 08:04:30,alice,write,doc_42.pdf,success,89
+2026-07-13 08:05:00,bob,read,doc_88.pdf,failure,450
+2026-07-13 08:05:15,bob,logout,,success,5
+2026-07-13 08:05:30,alice,logout,,success,4
+2026-07-13 08:05:45,diana,login,,success,11
+2026-07-13 08:06:00,diana,write,doc_55.pdf,success,67
+2026-07-13 08:06:30,diana,read,doc_17.pdf,failure,389
+2026-07-13 08:07:00,alice,login,,success,14
+2026-07-13 08:07:20,alice,read,doc_88.pdf,failure,512
+2026-07-13 08:07:45,eve,login,,success,20
+2026-07-13 08:08:00,eve,read,doc_01.pdf,success,7
+2026-07-13 08:08:30,eve,write,doc_42.pdf,success,55
+2026-07-13 08:09:00,bob,login,,success,13
+2026-07-13 08:09:15,bob,delete,doc_55.pdf,success,31
+2026-07-13 08:09:45,charlie,read,doc_01.pdf,success,9
+2026-07-13 08:10:00,charlie,logout,,success,3
+2026-07-13 08:10:15,diana,logout,,success,6

@@ -1,0 +1,2 @@
+hello CLI!
+今天是 Thu Jul 16 23:16:06 CST 2026
